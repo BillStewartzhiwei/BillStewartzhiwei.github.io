@@ -1,0 +1,6 @@
+public/
+resources/
+.DS_Store
+*.log
+hugo_stats.json
+.hugo_build.lock
