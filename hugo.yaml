@@ -1,4 +1,4 @@
-baseURL: "https://zhiwei3217.github.io/"
+baseURL: "https://BillStewartzhiwei.github.io/"
 locale: zh-cn
 title: "ZhiWei's Tech Notes"
 theme: PaperMod
@@ -59,7 +59,7 @@ params:
   # 社交图标
   socialIcons:
     - name: github
-      url: "https://github.com/zhiwei3217"
+      url: "https://github.com/BillStewartzhiwei"
 
   # 首页显示
   homeInfoParams:
@@ -110,7 +110,7 @@ menu:
       weight: 30
     - identifier: github
       name: GitHub
-      url: "https://github.com/zhiwei3217"
+      url: "https://github.com/BillStewartzhiwei"
       weight: 40
 
 # 输出格式
